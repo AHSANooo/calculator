@@ -14,3 +14,4 @@ calculator_app/build/
 *.exe
 *.pkg
 .gitignore
+node_modules
